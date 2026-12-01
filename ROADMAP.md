@@ -1,14 +1,14 @@
 ---
 title: "Turnfile ROADMAP"
-version: "0.2.0"
-last_updated: 2026-10-11
-status: frozen
-description: "Non-normative planning roadmap for Turnfile. Frozen 2026-10-11: Turnfile is in maintenance-only mode and every item below is parked behind the INTENT reopen trigger."
+version: "0.3.0"
+last_updated: 2026-11-30
+status: retired
+description: "Non-normative planning roadmap for Turnfile, closed on retirement. Turnfile was retired on 2026-11-30 and nothing below will be scheduled; kept as the record of planned and parked work."
 tags: [roadmap, planning, turnfile, agents, governance]
 ---
 # Roadmap
-Status: frozen 2026-10-11. Turnfile v1.0.0 is a stable specification in maintenance-only mode (see the Maintenance-only mode section of `INTENT.md`). Nothing below is scheduled. Items return only if the INTENT reopen trigger fires and the Maintainer reopens active development.
-While frozen, the only planned work is maintenance: validator, schema, template and CLI correctness fixes with eval coverage, documentation and public-surface accuracy, dependency and security updates, and citation metadata (`CITATION.cff`, added 2026-10-11). OpenSSF Scorecard work was declined on 2026-10-11. Any future release uses an annotated signed tag; `v1.0.0` stays a lightweight tag and is not rewritten.
+Status: closed 2026-11-30. Turnfile is retired and its repository archived (see the Retired section of `INTENT.md`). Nothing below is scheduled, and maintenance has ended. The rest of this document is kept as the record of what was planned and parked.
+From 2026-10-11 to 2026-11-30 Turnfile was frozen in maintenance-only mode. While frozen, the only planned work was maintenance: validator, schema, template and CLI correctness fixes with eval coverage, documentation and public-surface accuracy, dependency and security updates, and citation metadata (`CITATION.cff`, added 2026-10-11). OpenSSF Scorecard work was declined on 2026-10-11. Any future release uses an annotated signed tag; `v1.0.0` stays a lightweight tag and is not rewritten.
 This roadmap is not normative. It records likely future work so unresolved items remain visible without becoming commitments.
 ## Current state
 Turnfile v1.0.0, the Minimal Governance Profile, shipped on 2026-07-02. The repo has a working protocol corpus, validation tooling, the portable CLI, examples from real multi-agent sessions, skills for Claude, Codex, and Gemini (full-active since session 21), and a passing local validation suite. Sections below that describe v1 release readiness are retained as the record of how the release gate was met.

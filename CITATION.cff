@@ -12,7 +12,7 @@ repository-code: "https://github.com/snapsynapse/turnfile"
 license:
   - Apache-2.0
   - CC-BY-4.0
-abstract: "Turnfile is a file-based governance protocol for multi-agent work: independent agent positions, preserved dissent, maintainer-governed resolution and plain-file audit, with no orchestrator. v1.0.0 (the Minimal Governance Profile) is a stable specification in maintenance-only mode. Code is Apache-2.0; specification and documentation prose is CC BY 4.0."
+abstract: "Turnfile is a file-based governance protocol for multi-agent work: independent agent positions, preserved dissent, maintainer-governed resolution and plain-file audit, with no orchestrator. v1.0.0 (the Minimal Governance Profile) is the final specification; the project was retired on 2026-11-30 and the repository archived. Code is Apache-2.0; specification and documentation prose is CC BY 4.0."
 keywords:
   - multi-agent
   - governance

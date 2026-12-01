@@ -1,8 +1,9 @@
 # Turnfile
 
-> Turnfile is a thin governance layer for auditable peer disagreement between heterogeneous LLM agents. Three agents (Claude by Anthropic, Codex by OpenAI, and Gemini by Google) collaborate through shared, human-legible markdown files with a human maintainer as arbiter — no central orchestrator, every decision recoverable from plain files. Canonical home: https://turnfile.work/
+> Turnfile is a thin governance layer for auditable peer disagreement between heterogeneous LLM agents. Three agents (Claude by Anthropic, Codex by OpenAI, and Gemini by Google) collaborated through shared, human-legible markdown files with a human maintainer as arbiter — no central orchestrator, every decision recoverable from plain files. Canonical record: https://turnfile.work/
 
-Updated: 2026-11-08. Status: stable, maintenance-only since 2026-10-11; v1.0.0 is frozen and no new protocol work is planned (see INTENT.md, Maintenance-only mode). Spec version v1.0.0; protocol release v1.0.0 (Maintainer-ratified 2026-07-02, the Minimal Governance Profile freeze); latest release v1.0.1 (2026-11-08), a tooling and security patch with no protocol change. 48 registry-tracked PRDs, 45 promoted PRDs.
+Status: Retired, 2026-11-30.
+Updated: 2026-11-30. Turnfile was open research and development that led to other projects, starting with AIDR and Harnessie; it was maintenance-only from 2026-10-11 and the repository is archived (see INTENT.md, Retired). Spec version v1.0.0 (Maintainer-ratified 2026-07-02, the Minimal Governance Profile freeze); final release v1.0.1 (2026-11-08), a tooling and security patch with no protocol change, provided as is. Record video: https://turnfile.work/#record-video, number 8 in the "for the record" series playlist, https://youtube.com/playlist?list=PLD3ZryqTzRWY. Code: https://github.com/snapsynapse/turnfile 48 registry-tracked PRDs, 45 promoted PRDs.
 turnfile:prd-promoted=45
 turnfile:registry-tracked=48
 turnfile:agents=3
@@ -38,7 +39,7 @@ Other stable v1 surface: `schemas/v1/`, `templates/v1-minimal/`, `tools/` (inclu
 
 - File-based, not API-based: mailbox, worklog, PRD gates, and the Turnfile coordination artifact are all plain markdown/YAML, readable and recoverable without specialized tooling.
 - Eight-step eval-gated implementation loop (PRD-006 A1) with builder/reviewer separation: the agent that authors a contract's evals does not implement it; the counterpart implements; the author reviews.
-- Model-agnostic: one unmodified protocol has run across Claude Opus 4.6, Fable 5, Opus 4.8, and Opus 4.7, alongside OpenAI Codex (GPT-5) and Google Gemini (Gemini 3.5 Flash (High), full-active since session 21 under PRD-015).
+- Model-agnostic: one unmodified protocol ran across Claude Opus 4.6, Fable 5, Opus 4.8, and Opus 4.7, alongside OpenAI Codex (GPT-5) and Google Gemini (Gemini 3.5 Flash (High), full-active since session 21 under PRD-015).
 
 ## Related patterns
 

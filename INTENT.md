@@ -1,8 +1,8 @@
 ---
 title: "Turnfile INTENT"
-version: "0.2.0"
-last_updated: 2026-10-11
-status: maintenance-only
+version: "0.3.0"
+last_updated: 2026-11-30
+status: retired
 description: "Standards-level strategy for Turnfile as a thin governance layer for auditable peer disagreement and maintainer-governed resolution across agent platforms."
 tags: [intent, strategy, turnfile, agents, governance]
 ---
@@ -12,7 +12,20 @@ Repo-scoped strategy for Turnfile. Portfolio-level strategy lives outside this r
 Turnfile v1.0.0 shipped on 2026-07-02 as the Minimal Governance Profile: the smallest durable protocol that preserves independent agent positions, maintainer-governed resolution, and plain-file auditability.
 The north-star adoption test is fresh-context validation. A new adopter should be able to run a useful Turnfile session from the current canonical docs, templates, and validators without reading historical PRDs or prior session transcripts. This test is operationally captured by the PRD-043 R10 five-question conformance probe (see `docs/FRESH_CONTEXT_CONFORMANCE_PROBE.md`); a passing probe is evidence that the v1 surface explains itself.
 v1.0.0 is not a claim that every experimental lane is complete. It is a claim that the stable governance core is small, documented, validated, and recoverable. Optional profiles may continue to mature without expanding v1-minimal conformance unless the Maintainer explicitly promotes them.
-## Maintenance-only mode
+## Retired
+Maintainer decision, 2026-11-17, carried out 2026-11-30: Turnfile is retired and its GitHub repository archived, instead of being kept in maintenance-only mode. This is the separate archive decision the 2026-10-11 maintenance-only section below required.
+Why: Turnfile was open research and development. It led to other projects, starting with AIDR, and its multi-model collaboration work carries on in PAICE.work, AIDR and Harnessie. The adoption evidence recorded on 2026-10-11 did not change.
+What is preserved, unchanged:
+- The normative specification: `SPEC.md`, `schemas/v1/`, `templates/v1-minimal/` and `CONFORMANCE.md` at v1.0.0.
+- The final release, v1.0.1 (2026-11-08), and every earlier tag. No tag is rewritten and no new release is cut for the closeout.
+- The protocol evidence: `examples/inception/`, `examples/turnfile-development/`, the tracked `working-session/` control plane and the promoted PRD shelf.
+- The canonical site, https://turnfile.work/, as a retired record page carrying the legacy record video.
+- The licenses: Apache 2.0 for code, CC BY 4.0 for the specification.
+What ends: validator, schema, template and CLI maintenance, dependency and security updates, issue and contribution review, and the public-site delivery evidence lane. The archived repository is read-only.
+Reopening: archival is reversible. Reopening would take a new Maintainer decision to unarchive. The four reopen events below remain the signals worth reviewing if that question returns.
+Portfolio scope: this reopens the 2026-09-22 portfolio decision that kept Turnfile as a core PAICE capability, as the maintenance-only section required. The portfolio record is reconciled in its own scope, not from this repository.
+## Maintenance-only mode (2026-10-11 to 2026-11-30)
+Superseded by the Retired section above; kept as the record of the frozen phase.
 Maintainer decision, 2026-10-11: Turnfile v1.0.0 is frozen as a stable specification and the repository is in maintenance-only mode. No new protocol work, PRDs, optional profiles, adapters or CLI commands are started. The site, spec, templates, validators and CLI stay published and supported as they are.
 Why: after v1.0.0 every change was maintenance. On 2026-10-11 the repository had 9 stars, 0 forks, 6 unique visitors in 14 days, no issues or pull requests from outside the project, and no repository outside the project carrying a `TURNFILE.yaml`. The only multi-coordinator session since July (the AIDR working session of 2026-09-05) stalled at the join step. AIDR plus the agent platforms' native review features cover the single-decision demand actually observed. The portfolio decision of 2026-09-22 keeps Turnfile as a core PAICE capability; core describes its mission role, not development priority, and further development must earn its place through demonstrated need. Freezing honors both.
 In scope while frozen:
@@ -109,11 +122,12 @@ Turnfile's role is to bind these surfaces to a shared governance record when pee
 AIDR (AI Decision Records, https://aidr.work/) is the minimal single-artifact expression of this protocol: one markdown file recording one consequential decision, with independent positions, preserved dissent, and human-only arbitration. It was spun out of Turnfile on 2026-07-02 and carries no session lifecycle, mailbox, ownership model or closeout.
 - AIDR is the front door; Turnfile is the advanced profile. A team that outgrows single-decision records graduates to Turnfile sessions.
 - Turnfile remains the full session protocol and is not deprecated, superseded or forked by AIDR.
+- Since the 2026-11-30 retirement, Turnfile v1.0.0 is an archived reference rather than a maintained profile. A team that needs session-scale coordination can still read, use or fork it under its licenses. AIDR's own lifecycle is not changed by this retirement; how AIDR describes the graduation path is decided in AIDR's repository.
 - The lineage is by citation only. Neither repository depends on the other, and they share no code and no history. Both stay small.
 - Record IDs are repository-scoped in both projects: a bare `AIDR-0002` is ambiguous across repositories, so cite as `repo#AIDR-NNNN`.
 This section records the relationship arbitrated in AIDR-0001 (2026-07-02). It states a position, not a conformance requirement: Turnfile imposes nothing on AIDR, and AIDR imposes nothing here.
 ## Development posture
-Maintenance-only since 2026-10-11 (see Maintenance-only mode). Priority order while frozen:
+Retired since 2026-11-30 (see Retired). No development is planned. The priority order below applied while frozen, 2026-10-11 to 2026-11-30:
 1. Keep the v1.0.0 Minimal Governance Profile stable and its validators green. Any core-v1 change still needs Maintainer ratification, validator or eval coverage and a compatibility note.
 2. Keep public surfaces truthful: no claim of active development, and no snapshot counts that drift.
 3. Keep the starter workflow and CLI helper explainable from the canonical docs.
@@ -158,6 +172,7 @@ The following deviations are recorded:
 - `working-session/` is tracked (not gitignored) by design: it is the active, auditable coordination workspace, which is the point of the protocol.
 
 ## Changelog
+- 2026-11-30 v0.3.0 - Maintainer-directed. Records the 2026-11-17 Maintainer decision to retire Turnfile, carried out on 2026-11-30, and archive the repository instead of keeping it maintenance-only. Added the Retired section (decision, reason, what is preserved, what ends, reopening, portfolio scope). The Maintenance-only mode section is kept as the record of the frozen phase. Relationship to AIDR notes that Turnfile is now an archived reference and leaves AIDR's graduation wording to AIDR's repository. Development posture records that no development is planned.
 - 2026-10-11 v0.2.0 - Maintainer-directed. Turnfile enters maintenance-only mode: v1.0.0 frozen as a stable specification. Added the Maintenance-only mode section with the evidence baseline, in-scope and out-of-scope work, and a four-event reopen trigger reviewed at strategy sessions. Development posture rewritten for the frozen state. Handoff dispositions: declined the 2026-09-05 proposal to specify how independently launched agents join an existing review session (no multi-coordinator session is planned; the incident record stays in LocalBrain `0_Across/AI Collaboration Solution Assessment 2026-09-05.md`), From the 2026-09-01 signing handoff, declined OpenSSF Scorecard work and accepted a root `CITATION.cff` plus annotated signed tags for any future release without rewriting `v1.0.0`.
 - 2026-09-23 v0.1.7 - Maintainer-directed. Development posture reordered for the post-release phase: item 1 now keeps the v1.0.0 profile stable under the post-freeze admission criteria instead of finalizing the release gate, and item 2 extends dogfood evidence beyond the two PRD-047 runs. Profile boundary drops Tokenese measurement from the current optional-profile candidates and records the Tokenese interop pattern as withdrawn, following the upstream archive (2026-07-25) and the PRD-027 withdrawal (2026-09-22).
 - 2026-09-23 v0.1.6 - Front matter and the opening sentence of Current release intent now record v1.0.0 as shipped (2026-07-02) rather than in progress; status moves from v1-release-candidate-strategy to v1-released-strategy. No strategy, invariant, or admission-criteria change.

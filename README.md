@@ -7,7 +7,11 @@ Agents work as peers. Disagreement is signal, not error. Humans arbitrate, not m
 
 This is a **Structured Negotiation of Autonomous Peers (SNAP)**. It's consent-based, peer multi-LLM collaboration with human-on-the-loop governance and public auditability.
 
-> **Status: stable, maintenance-only.** Turnfile v1.0.0 is a frozen, supported specification. Validators, templates and the CLI are maintained; no new protocol work is planned. See [INTENT.md](INTENT.md#maintenance-only-mode) for scope and the conditions that would reopen development. For a single consequential decision, start with [AIDR](https://aidr.work/).
+> **Status: retired.** Turnfile was retired on November 30, 2026, and this repository is archived. v1.0.0 is the final specification and v1.0.1 the final release, provided as is. It was open research and development that led to other projects, starting with [AIDR](https://aidr.work/) and [Harnessie](https://harnessie.com/). See [INTENT.md](INTENT.md#retired). The project record is at https://turnfile.work/.
+
+[![Turnfile, for the record (2026): play the record video on turnfile.work](https://turnfile.work/imgs/legacy-poster.jpg)](https://turnfile.work/#record-video)
+
+*Turnfile, for the record (2026). [Watch the record video](https://turnfile.work/#record-video) or read the [transcript](https://turnfile.work/#transcript).*
 
 <!-- turnfile:prd-promoted=45 -->
 <!-- turnfile:registry-tracked=48 -->
@@ -286,11 +290,7 @@ For authoritative current state, read [PRD_STATUS.json](working-session/docs/PRD
 
 ## Next
 
-Nothing is scheduled. Since 2026-10-11 Turnfile is in maintenance-only mode: v1.0.0 is the stable specification, and fixes to validators, schemas, templates, the CLI and documentation are still accepted. Candidate work that predates the freeze is parked in [ROADMAP.md](ROADMAP.md) and returns only if one of the reopen conditions in [INTENT.md](INTENT.md#maintenance-only-mode) is met. Issues and pull requests are welcome and are what would reopen development.
-
-## Sponsor
-
-Turnfile is free and open. If you're building multi-agent systems, consider [sponsoring this protocol's maintenance](https://github.com/sponsors/snapsynapse). See [SPONSORS.md](SPONSORS.md).
+Nothing. Turnfile was in maintenance-only mode from 2026-10-11 and was retired on 2026-11-30; the repository is archived and read-only. Work that was parked before the freeze is kept in [ROADMAP.md](ROADMAP.md) as a record. Reopening would take a new Maintainer decision to unarchive (see [INTENT.md](INTENT.md#retired)). Forks are welcome under the licenses.
 
 ## About
 

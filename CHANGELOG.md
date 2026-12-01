@@ -6,6 +6,23 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Turnfile is retired on 2026-11-30 (Maintainer decision, 2026-11-17), superseding the 2026-10-11 maintenance-only
+  mode, and the GitHub repository is archived after this closeout. The specification stays v1.0.0
+  and v1.0.1 stays the final release; no tag is rewritten and no closeout release is cut.
+  INTENT.md v0.3.0 adds a Retired section recording the decision, what is preserved and what ends.
+  ROADMAP.md v0.3.0 is closed. CONTRIBUTING.md and SECURITY.md state that contributions, issue
+  review and security fixes have ended, and the public-site delivery evidence lane is retired with
+  them.
+- The landing page at https://turnfile.work/ is the retired record: status banner, the legacy record
+  video (number 8 in the "for the record" series playlist, with a transcript), the reason it stopped
+  and a facts card. Install becomes Final release, pinned to `v1.0.1`; the star and sponsor links are
+  removed. README, `docs/llms.txt`, `docs/sitemap.xml`, `CITATION.cff`, `PROJECT_CONTEXT.md` and
+  `CLAUDE.md` state the retired status. The assistant guide pair is unchanged and still describes the
+  final release.
+- RELEASE_CHECKLIST.md notes how to verify signed tags when `gpg.ssh.allowedSignersFile` is unset.
+
 ### Fixed
 
 - `docs/sitemap.xml` listed the landing page with `<lastmod>` 2026-10-11 after the v1.0.1 release

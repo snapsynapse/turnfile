@@ -36,5 +36,23 @@ Repo: https://github.com/snapsynapse/turnfile
 ## Current status
 
 - v1.0.0 shipped 2026-07-02 ("Minimal Governance Profile freeze"). v1.0.1 (2026-11-08) is a tooling, documentation and security patch; the spec stays v1.0.0.
-- Maintenance-only since 2026-10-11 (see `INTENT.md`, "Maintenance-only mode"): no new protocol work is planned; validators, templates, the CLI and documentation are maintained. Pre-v1 history is preserved as archive, not required reading for adopters.
-- Treat 1.0.1 as the current stable release line; check `CHANGELOG.md` `[Unreleased]` for changes since.
+- Retired 2026-11-30 (Maintainer decision 2026-11-17) and the repository archived (see `INTENT.md`, "Retired"); maintenance-only from 2026-10-11 until then. No further work is planned. Pre-v1 history is preserved as archive, not required reading for adopters.
+- 1.0.1 is the final release; `CHANGELOG.md` `[Unreleased]` records the closeout.
+
+# Retirement
+
+Recorded by the retired-page workflow, 2026-11-30.
+
+- mode: retire
+- publish_root: docs/
+- pre_retirement_commit: 18ff6ee (un-retire path: `git checkout 18ff6ee -- docs/`)
+- status_word: Retired
+- retired_date: 2026-11-30 (Maintainer decision 2026-11-17)
+- retirement_reason: Sam, 2026-11-30: open research and development that led to other projects and continues through his other multi-model collaboration work (PAICE.work, AIDR, Harnessie).
+- youtube_id: h3MSYlFUsc0 (the shipped cut, used as the fallback)
+- playlist_id: PLD3ZryqTzRWY
+- playlist_position: 8
+- video_title: Turnfile: for the record (2:49, uploaded 2026-11-30)
+- final_release: v1.0.1 (2026-11-08); specification v1.0.0 (2026-07-02)
+- secondary_demo_fate: none (single-page site)
+- domain_plan: lapse. turnfile.work is registered through 2027-02-09. The long-term record home is https://snapsynapse.github.io/turnfile/, which needs the Pages custom domain (docs/CNAME) removed before the lapse.

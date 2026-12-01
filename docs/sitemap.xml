@@ -2,37 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://turnfile.work/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>never</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://turnfile.work/PROTOCOL_CORE.md</loc>
     <lastmod>2026-06-17</lastmod>
+    <changefreq>never</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://turnfile.work/COMMUNICATIONS_PROTOCOL.md</loc>
     <lastmod>2026-06-17</lastmod>
+    <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://turnfile.work/HUMAN_GOVERNANCE.md</loc>
     <lastmod>2026-06-17</lastmod>
+    <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://turnfile.work/CONFLICT_RESOLUTION.md</loc>
     <lastmod>2026-06-17</lastmod>
+    <changefreq>never</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://turnfile.work/BOOT_SEQUENCE.md</loc>
     <lastmod>2026-06-17</lastmod>
+    <changefreq>never</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://turnfile.work/LLM_ONBOARDING.md</loc>
     <lastmod>2026-06-17</lastmod>
+    <changefreq>never</changefreq>
     <priority>0.6</priority>
   </url>
 </urlset>

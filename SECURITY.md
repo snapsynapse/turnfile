@@ -1,6 +1,8 @@
 # Security
-## Reporting vulnerabilities
-If you discover a security issue in Turnfile, report it through GitHub's private vulnerability reporting:
+## Status
+Turnfile was retired on 2026-11-30 and this repository is archived. No security fixes are planned, and the final release, v1.0.1, is provided as is under its licenses. To patch it, fork it. The rest of this document records the security policy and trust model as they stood while the project was active; the trust model still describes what a Turnfile record does and does not prove.
+## Reporting vulnerabilities (while active)
+While the project was active, security issues were reported through GitHub's private vulnerability reporting:
 Security tab > Report a vulnerability
 Do not open a public issue for security vulnerabilities.
 ## Scope

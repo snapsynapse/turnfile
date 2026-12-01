@@ -46,9 +46,9 @@ Per `package.json` and `.github/workflows/validate.yml`:
 - `node tools/session-orient.mjs --agent <agent> --emit human` and `node tools/prd-status-summary.mjs --gates v1` — session/release status tooling referenced in handshake docs.
 - CI: `.github/workflows/validate.yml` (push to main + PRs, runs `npm run validate` and `npm run evals:prd`) and `.github/workflows/pages.yml` (deploys `docs/` to GitHub Pages on push to main).
 
-## Current state (as of 2026-11-08)
+## Current state (as of 2026-11-30)
 
-- **Maintenance-only mode** since 2026-10-11 (Maintainer decision; see `INTENT.md`, "Maintenance-only mode"). v1.0.0 is a frozen, stable specification. In scope: validator, schema, template and CLI correctness fixes with eval coverage; documentation and public-surface accuracy; dependency and security updates; issue and contribution review. Out of scope: new PRDs, core-v1 changes, optional profiles, adapters, integration notes, tool-layout consolidation, Scorecard work. Do not start out-of-scope work unless the Maintainer reopens development under the INTENT reopen trigger.
+- **Retired** 2026-11-30 (Maintainer decision 2026-11-17; see `INTENT.md`, "Retired"). The repository is archived and read-only. v1.0.0 is the final specification and v1.0.1 the final release. No development, maintenance, issue or contribution review is planned. Reopening takes a new Maintainer decision to unarchive. The earlier maintenance-only phase (2026-10-11 to 2026-11-30) is recorded in `INTENT.md`.
 - **v1.0.0 shipped** (2026-07-02): the Minimal Governance Profile. Root + `docs/` + `schemas/v1/` + `templates/v1-minimal/` + `tools/` + promoted PRDs in `docs/prds/` are the stable v1 reading surface.
 - Registry: 48 tracked PRDs, 45 promoted (`working-session/docs/PRD_STATUS.json` is authoritative).
 - Live session state: `working-session/TURNFILE.yaml`, `MAILBOX.md`, `WORKLOG.md`. Latest release is 1.0.1 (2026-11-08), a tooling and security patch; the spec stays v1.0.0. Check `CHANGELOG.md` `[Unreleased]` for post-release changes.

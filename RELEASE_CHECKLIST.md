@@ -61,6 +61,10 @@ locally (`git tag -v vX.Y.Z`) and on GitHub before `gh release create`. Do not
 replace or force-update the lightweight `v1.0.0` tag. Bump `version` and
 `date-released` in `CITATION.cff` in the same release commit.
 
+`gpg.ssh.allowedSignersFile` is not set on this machine, so a bare `git tag -v` errors.
+Verify with a scratch allowed-signers file built from the GitHub-registered signing key:
+`git -c gpg.ssh.allowedSignersFile=FILE tag -v vX.Y.Z`.
+
 ## 5. Close-out grep
 
 ```bash

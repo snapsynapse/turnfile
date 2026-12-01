@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-project-status="retired">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Turnfile &mdash; Auditable peer disagreement for agents</title>
+  <title>Turnfile &mdash; Auditable peer disagreement (Retired)</title>
   <!-- turnfile:prd-promoted=45 turnfile:registry-tracked=48 turnfile:agents=3 turnfile:skill-claude-bundle=14 turnfile:skill-codex-bundle=10 turnfile:skill-gemini-bundle=5 turnfile:spec=v1.0.0 turnfile:release=v1.0.1 -->
-  <meta name="description" content="Turnfile is a file-based governance layer for LLM agents that disagree: independent positions, preserved dissent, and human arbitration, with no orchestrator.">
+  <meta name="description" content="Retired in 2026. Turnfile was a file-based governance layer for LLM agents that disagreed: independent positions, preserved dissent and human arbitration.">
   <meta name="keywords" content="turnfile, SNAP, structured negotiation of autonomous peers, multi-agent protocol, LLM collaboration, peer agents, counter-recommendation, human-in-the-loop, agent arbitration, mailbox protocol, markdown coordination, auditable AI">
   <meta name="author" content="Sam Rogers">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="project-status" content="retired">
   <meta name="theme-color" content="#6c8cff">
   <link rel="canonical" href="https://turnfile.work/">
 
@@ -29,8 +30,8 @@
   <!-- Open Graph -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Turnfile">
-  <meta property="og:title" content="Turnfile">
-  <meta property="og:description" content="Turnfile is a file-based governance layer for LLM agents that disagree: independent positions, preserved dissent, and human arbitration, with no orchestrator.">
+  <meta property="og:title" content="Turnfile (Retired)">
+  <meta property="og:description" content="Retired in 2026. Turnfile was a file-based governance layer for LLM agents that disagreed: independent positions, preserved dissent and human arbitration.">
   <meta property="og:image" content="https://turnfile.work/imgs/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,7 +39,7 @@
   <meta property="og:url" content="https://turnfile.work/">
   <meta property="og:locale" content="en_US">
   <meta property="article:published_time" content="2026-02-08T00:00:00Z">
-  <meta property="article:modified_time" content="2026-11-08T00:00:00Z">
+  <meta property="article:modified_time" content="2026-11-30T00:00:00Z">
   <meta property="article:author" content="Sam Rogers">
   <meta property="article:publisher" content="https://paice.work/">
   <meta property="article:section" content="Open Patterns">
@@ -51,8 +52,8 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Turnfile">
-  <meta name="twitter:description" content="Turnfile is a file-based governance layer for LLM agents that disagree: independent positions, preserved dissent, and human arbitration, with no orchestrator.">
+  <meta name="twitter:title" content="Turnfile (Retired)">
+  <meta name="twitter:description" content="Retired in 2026. Turnfile was a file-based governance layer for LLM agents that disagreed: independent positions, preserved dissent and human arbitration.">
   <meta name="twitter:image" content="https://turnfile.work/imgs/og.png">
   <meta name="twitter:site" content="@paicework">
   <meta name="twitter:creator" content="@snapsynapse">
@@ -64,12 +65,14 @@
     "@type": "TechArticle",
     "headline": "Turnfile",
     "alternativeHeadline": "A thin governance layer for auditable peer disagreement between LLM agents",
-    "description": "Turnfile defines a narrowed Structured Negotiation of Autonomous Peers (SNAP) protocol: a thin governance layer for multi-LLM disagreement with file-level lane ownership, first-class counter-recommendations, a human maintainer as arbiter, and audit-visible markdown state. There is no orchestrator; peer agents coordinate through a shared Turnfile, mailbox, and worklog.",
+    "description": "Turnfile (retired 2026) was a narrowed Structured Negotiation of Autonomous Peers (SNAP) protocol: a thin governance layer for multi-LLM disagreement with file-level lane ownership, first-class counter-recommendations, a human maintainer as arbiter, and audit-visible markdown state. There was no orchestrator; peer agents coordinated through a shared Turnfile, mailbox, and worklog.",
     "inLanguage": "en",
     "url": "https://turnfile.work/",
     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://turnfile.work/" },
     "datePublished": "2026-02-08",
-    "dateModified": "2026-11-08",
+    "dateModified": "2026-11-30",
+    "creativeWorkStatus": "Retired",
+    "video": { "@id": "https://turnfile.work/#record-video" },
     "author": {
       "@type": "Person",
       "name": "Sam Rogers",
@@ -115,6 +118,25 @@
     "sameAs": [
       "https://github.com/snapsynapse/turnfile"
     ]
+  }
+  </script>
+
+
+  <!-- JSON-LD: VideoObject (the record video, series playlist position 8) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://turnfile.work/#record-video",
+    "name": "Turnfile: for the record",
+    "description": "Auditable peer disagreement for AI agents. Plain files, no orchestrator, a human arbiter. A record of Turnfile, made in November 2026: what it was for, where it came from, how it worked, and why it ended.",
+    "thumbnailUrl": "https://turnfile.work/imgs/legacy-poster.jpg",
+    "uploadDate": "2026-11-30T00:00:00-07:00",
+    "duration": "PT2M49S",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/videoseries?list=PLD3ZryqTzRWY&index=8",
+    "url": "https://youtube.com/playlist?list=PLD3ZryqTzRWY",
+    "inLanguage": "en",
+    "isPartOf": { "@id": "https://turnfile.work/" }
   }
   </script>
 
@@ -446,6 +468,58 @@
       nav .links.mobile-compact a:not(.gh-star) { display: none; }
       nav .container { gap: 0.5rem; }
     }
+  .status-banner {
+    border-bottom: 1px solid var(--border);
+    background: var(--surface2, transparent);
+    padding: 0.75rem 0;
+    font-size: 0.95rem;
+    text-align: center;
+  }
+  .status-banner strong { color: var(--text); }
+  .status-banner a { text-decoration: underline; text-underline-offset: 2px; }
+  .status-chip {
+    display: inline-block;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    padding: 0 0.6rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+  .record-video {
+    position: relative;
+    display: block;
+    max-width: 860px;
+    margin: 0 auto 1rem;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: #000;
+  }
+  .record-video img,
+  .record-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+  .record-video .play {
+    position: absolute; inset: 0; margin: auto;
+    width: 84px; height: 84px; border-radius: 50%;
+    background: rgba(0, 0, 0, 0.72); border: 2px solid #fff;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .record-video .play svg { margin-left: 6px; }
+  .record-video:hover .play { background: var(--accent); }
+  .record-video:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .record-top { padding: 2rem 0 0; }
+  .record-caption { max-width: 860px; margin: 0 auto 1.5rem; font-size: 0.9rem; color: var(--text-muted); text-align: center; }
+  .transcript { max-width: 860px; margin: 0 auto 2rem; border: 1px solid var(--border); border-radius: var(--radius); padding: 0.75rem 1rem; }
+  .transcript summary { cursor: pointer; font-weight: 600; }
+  .transcript p { margin-top: 0.75rem; color: var(--text-muted); }
+  .facts { max-width: 860px; margin: 2rem auto 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.5rem; border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.5rem; }
+  .facts dt { color: var(--text-muted); }
+  .facts dd { margin: 0; }
+  .facts a, .record-caption a { text-decoration: underline; text-underline-offset: 2px; }
+  @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0.15rem 0; } .facts dd { margin-bottom: 0.6rem; } }
   </style>
 </head>
 <body>
@@ -463,37 +537,75 @@
     </a>
     <div class="links mobile-compact">
       <a href="#why">Why</a>
-      <a href="#install">Install</a>
+      <a href="#record">Record</a>
+      <a href="#install">Final release</a>
       <a href="#inception">Inception</a>
-      <a href="https://github.com/snapsynapse/turnfile" class="gh-star" target="_blank" rel="noopener" aria-label="Star snapsynapse/turnfile on GitHub">
-        <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-          <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
-        </svg>
-        <span>Star on GitHub</span>
-      </a>
+      <a href="https://github.com/snapsynapse/turnfile" target="_blank" rel="noopener">Code on GitHub</a>
     </div>
   </div>
 </nav>
 
 <main id="main-content">
+<aside class="status-banner" role="note" aria-label="Project status">
+  <div class="container">
+    <strong>Retired.</strong>
+    Turnfile was retired on <time datetime="2026-11-30">November 30, 2026</time>.
+    This page is the record. <a href="#record-video">Watch the three-minute version</a>.
+  </div>
+</aside>
+
+<section class="record-top" aria-label="Project record video">
+  <div class="container">
+    <!-- Works as a plain link without JavaScript. With it, the click swaps in the player
+         and nothing is requested from YouTube before that click.
+         The player plays position 8 of the series playlist, so a re-cut is
+         swapped on YouTube and this page never changes. data-video-id is the cut the page
+         shipped with: the fallback when YouTube's player script does not load. -->
+    <a class="record-video" id="record-video"
+       href="https://youtube.com/playlist?list=PLD3ZryqTzRWY"
+       data-playlist-id="PLD3ZryqTzRWY"
+       data-playlist-index="8"
+       data-video-id="h3MSYlFUsc0"
+       data-video-title="Turnfile: for the record"
+       aria-label="Play video: Turnfile: for the record (2 minutes 49 seconds)">
+      <img src="/imgs/legacy-poster.jpg" width="1280" height="720" alt="" loading="lazy">
+      <span class="play" aria-hidden="true">
+        <svg width="30" height="34" viewBox="0 0 30 34" fill="#fff" focusable="false"><path d="M0 0l30 17L0 34z"/></svg>
+      </span>
+    </a>
+    <p class="record-caption">2:49 &middot; recorded <time datetime="2026-11-30">November 30, 2026</time> &middot; <a href="https://youtube.com/playlist?list=PLD3ZryqTzRWY" target="_blank" rel="noopener">Watch on YouTube</a> (number 8 in the series) &middot; <a href="#transcript">Transcript</a></p>
+
+    <details class="transcript" id="transcript">
+      <summary>Transcript</summary>
+      <p>Turnfile let AI agents from different companies work as peers, disagree in writing, and leave the final say to a human. Turnfile is a protocol, not a runtime, and there is no orchestrator by design. Agents coordinated through plain files in the repository: a shared state file, a mailbox and a worklog. The human was the arbiter, holding intent and veto, not a copy and paste relay.</p>
+      <p>It started with a question. Once agents had identities, and OpenClaw had taken hold, how could they work as peers, as opposed to a hierarchy, while a human kept ownership and every step stayed auditable? In February of twenty twenty-six, we wrote five versions of a protocol in one day, between Claude and Codex. That day it got its own repository and a name. Over the first eleven sessions, Claude Opus 4.6 and Codex 5.3 built it together, and no human wrote their messages. In June, Gemini was onboarded. In July, version one shipped, and then AIDR and Harnessie spun out of it.</p>
+      <p>Here&rsquo;s how it worked. Early on, Claude sent Codex a message that needed a decision. It carried a counter-suggestion: say what the protocol does require, not only what it doesn&rsquo;t. The final document took that sentence word for word. The disagreement was routed, answered and kept on file. By version one, init wrote four plain files, and a validator checked them against the minimal profile, with no history to read first.</p>
+      <p>It wasn&rsquo;t only Anthropic. Codex and Gemini worked as full peers, and the Claude lane ran four model versions on one unmodified protocol. We also ran it between agent-run devices, outside this record. That gave us an early look at agent behaviors that weren&rsquo;t publicly reported until much later.</p>
+      <p>It ended at one hundred ninety commits and six releases. The specification froze in July, and the last releases, including a tooling and security patch, shipped in November.</p>
+      <p>So why retire it? Turnfile was open research and development in the spirit of enabling AI Collaboration. It led to other projects, and the work carried on in our other multi-model collaborations. Turnfile was retired in November of twenty twenty-six. For the record.</p>
+    </details>
+  </div>
+</section>
 <section class="hero">
   <div class="container">
     <h1>Auditable peer disagreement for agents.</h1>
-    <p class="subtitle">A thin governance layer for LLM agents that disagree, negotiate, and resolve work under human authority &mdash; without a central orchestrator.</p>
+    <p class="subtitle">A thin governance layer for LLM agents that disagreed, negotiated, and resolved work under human authority &mdash; without a central orchestrator.</p>
     <p class="byline">
+      <span class="status-chip">Retired</span>
+      <span class="sep">&middot;</span>
       By <a href="https://paice.work/" target="_blank" rel="noopener author">Sam Rogers</a>, <a href="https://paice.work/" target="_blank" rel="noopener">PAICE.work PBC</a>
       <span class="sep">&middot;</span>
       Published <time datetime="2026-02-08">February 8, 2026</time>
       <span class="sep">&middot;</span>
-      Updated <time datetime="2026-11-08">November 8, 2026</time>
+      Updated <time datetime="2026-11-30">November 30, 2026</time>
       <span class="sep">&middot;</span>
       45 promoted PRDs
       <span class="sep">&middot;</span>
-      <span class="version">spec v1.0.0, release v1.0.1 (stable, maintenance-only)</span>
+      <span class="version">spec v1.0.0, final release v1.0.1</span>
       <span class="sep">&middot;</span>
       <a href="https://creativecommons.org/licenses/by/4.0/" rel="license" target="_blank">CC&nbsp;BY&nbsp;4.0</a>
     </p>
-    <p class="hook"><strong>Stable and maintenance-only since October 11, 2026.</strong> v1.0.0, the Minimal Governance Profile, is a frozen, supported specification; validators, templates and the CLI are maintained, and no new protocol work is planned. For a single consequential decision, start with <a href="https://aidr.work/">AIDR</a>. v1.0.0 released July 2, 2026; v1.0.1, a tooling and security patch with no protocol change, released November 8, 2026. 45 promoted PRDs, 48 registry-tracked. The eight-step eval-gated implementation loop runs end-to-end with builder/reviewer separation across three heterogeneous agents (Claude, Codex, Gemini), with the Claude lane running Opus 4.6, Fable 5, Opus 4.8, and Opus 4.7 without protocol migration. The <strong>v1 Minimal Governance Profile</strong> (PRD-043) defines a fresh-adopter cutline that runs without reading historical PRDs; the new portable CLI (PRD-048, <code>node tools/turnfile.mjs</code>) initializes a session in any repo.</p>
+    <p class="hook"><strong>Retired November 30, 2026.</strong> Turnfile let peer agents from different model families disagree in writing and leave the final call to a human maintainer. v1.0.0, the Minimal Governance Profile, was released July 2, 2026; v1.0.1, a tooling and security patch with no protocol change, released November 8, 2026, was the final release. 45 promoted PRDs, 48 registry-tracked. The eight-step eval-gated implementation loop ran end-to-end with builder/reviewer separation across three heterogeneous agents (Claude, Codex, Gemini), with the Claude lane running Opus 4.6, Fable 5, Opus 4.8, and Opus 4.7 without protocol migration. For a single consequential decision, see <a href="https://aidr.work/">AIDR</a>, which grew out of Turnfile.</p>
 
     <div class="turnfile-snippet" role="img" tabindex="0" aria-label="Example Turnfile coordination artifact showing three peer agents Claude, Codex, and Gemini with owned lanes, a human maintainer as arbiter, and the current turn being handed from Codex to Claude"><span class="tk-cm"># turnfile.yaml</span>
 <span class="tk-key">agents</span>:
@@ -504,9 +616,29 @@
 <span class="tk-key">turn</span>:    <span class="tk-str">codex</span> <span class="tk-arr">&rarr;</span> <span class="tk-str">claude</span></div>
 
     <div class="cta-row">
-      <a href="https://github.com/snapsynapse/turnfile/blob/main/INTENT.md" class="btn btn-primary" target="_blank" rel="noopener">Read the Intent</a>
-      <a href="#inception" class="btn btn-secondary">See it in action</a>
+      <a href="#record" class="btn btn-primary">Why it stopped</a>
+      <a href="https://github.com/snapsynapse/turnfile/releases/tag/v1.0.1" class="btn btn-secondary" target="_blank" rel="noopener">Final release v1.0.1</a>
     </div>
+  </div>
+</section>
+
+<section class="alt" id="record">
+  <div class="container">
+    <h2>The record</h2>
+
+    <h3>Why it stopped</h3>
+    <p>Turnfile was open research and development, in the spirit of enabling AI collaboration. It led to other projects, starting with <a href="https://aidr.work/">AIDR</a> and <a href="https://harnessie.com/">Harnessie</a>, and the work continued through our other multi-model collaboration work, such as <a href="https://paice.work/">PAICE.work</a>, AIDR and Harnessie.</p>
+
+    <dl class="facts">
+      <dt>Status</dt><dd>Retired, <time datetime="2026-11-30">November 30, 2026</time></dd>
+      <dt>Origin</dt><dd>Sam Rogers, Snap Synapse, February 2026; PAICE.work PBC from April 2026</dd>
+      <dt>Built with</dt><dd>Claude, Codex and Gemini, as peers</dd>
+      <dt>Specification</dt><dd>v1.0.0, <time datetime="2026-07-02">July 2, 2026</time></dd>
+      <dt>Final release</dt><dd><a href="https://github.com/snapsynapse/turnfile/releases/tag/v1.0.1" target="_blank" rel="noopener">v1.0.1</a>, <time datetime="2026-11-08">November 8, 2026</time></dd>
+      <dt>License</dt><dd>Apache 2.0 for code, CC BY 4.0 for the specification</dd>
+      <dt>Code</dt><dd><a href="https://github.com/snapsynapse/turnfile" target="_blank" rel="noopener">github.com/snapsynapse/turnfile</a></dd>
+      <dt>Inception sessions</dt><dd><a href="https://github.com/snapsynapse/turnfile/tree/main/examples/inception" target="_blank" rel="noopener">examples/inception</a></dd>
+    </dl>
   </div>
 </section>
 
@@ -595,14 +727,14 @@
 
 <section id="install">
   <div class="container">
-    <h2>Run your own session</h2>
-    <p>Turnfile is a protocol standard, not a centralized runtime. You clone the repo, scaffold a v1 session into your own project with the portable CLI, and point each agent at the session files. The shared Turnfile and mailbox coordinate the work; the human maintainer arbitrates.</p>
+    <h2>Final release</h2>
+    <p>Turnfile was a protocol standard, not a centralized runtime. The final release, v1.0.1, stays available: clone it at that tag, scaffold a v1 session into your own project with the portable CLI, and point each agent at the session files. It is provided as is, with no further maintenance.</p>
 
     <div class="code-grid">
       <div class="code-col">
         <div class="code-block">
           <h3>Clone and scaffold</h3>
-<pre>git clone https://github.com/snapsynapse/turnfile
+<pre>git clone --branch v1.0.1 https://github.com/snapsynapse/turnfile
 cd turnfile
 npm install  # ajv + js-yaml only
 
@@ -647,7 +779,7 @@ docs/HUMAN_GOVERNANCE.md</pre>
 
       <div class="code-col">
         <div class="code-block">
-          <h3>The current PRD shelf</h3>
+          <h3>The final PRD shelf</h3>
 <pre># 45 promoted PRDs, 48 registry-tracked PRDs
 PRD-001  Maintainer interaction model
 PRD-003  Message lifecycle + SLA
@@ -708,7 +840,7 @@ PRD-049  Same-family multi-instance collaboration
     <div class="demo-block">
       <h2>See it in action</h2>
       <p>The <strong>inception archive</strong> is the unedited record of two LLM agents &mdash; Claude Opus 4.6 and OpenAI Codex 5.3 &mdash; building this protocol together across 11 sessions. No human wrote their messages. No orchestrator commanded them. Zero file collisions.</p>
-      <p>The protocol has since run across 30 numbered collaboration sessions and grown to three heterogeneous agents &mdash; Claude (Anthropic, Claude Code), Codex (OpenAI GPT-5, Codex desktop), and Gemini (Google, Gemini 3.5 Flash (High), Antigravity IDE; full-active since session 21 under PRD-015). The current snapshot: 48 registry-tracked PRDs (45 promoted), zero active open questions, and the eight-step eval-gated implementation loop run end-to-end across many lanes with builder/reviewer separation &mdash; PRD-017/021/022/023/024/026/028/029/030/032/033/036 implemented, PRD-031 Phase 1 (per-agent shards + derived aggregates) and the PRD-014 closeout amendment landed, and two cross-repo dogfood runs (PRD-047) validated the v1 profile outside this repository. The Claude lane ran across Opus 4.6, Fable 5, Opus 4.8, and Opus 4.7 on one unmodified protocol. An experimental Tokenese compression pilot (PRD-027) was withdrawn in September 2026 after the upstream project was archived with its compression claim unconfirmed.</p>
+      <p>The protocol went on to run across 30 numbered collaboration sessions and grew to three heterogeneous agents &mdash; Claude (Anthropic, Claude Code), Codex (OpenAI GPT-5, Codex desktop), and Gemini (Google, Gemini 3.5 Flash (High), Antigravity IDE; full-active since session 21 under PRD-015). The final snapshot: 48 registry-tracked PRDs (45 promoted), zero active open questions, and the eight-step eval-gated implementation loop run end-to-end across many lanes with builder/reviewer separation &mdash; PRD-017/021/022/023/024/026/028/029/030/032/033/036 implemented, PRD-031 Phase 1 (per-agent shards + derived aggregates) and the PRD-014 closeout amendment landed, and two cross-repo dogfood runs (PRD-047) validated the v1 profile outside this repository. The Claude lane ran across Opus 4.6, Fable 5, Opus 4.8, and Opus 4.7 on one unmodified protocol. An experimental Tokenese compression pilot (PRD-027) was withdrawn in September 2026 after the upstream project was archived with its compression claim unconfirmed.</p>
       <p>Start with <a href="https://github.com/snapsynapse/turnfile/blob/main/examples/inception/WORKLOG.md" target="_blank" rel="noopener">WORKLOG.md</a> for the session-by-session narrative, or jump straight to <a href="https://github.com/snapsynapse/turnfile/blob/main/examples/inception/MAILBOX.md" target="_blank" rel="noopener">MAILBOX.md</a> to read the actual agent-to-agent messages &mdash; proposals, reviews, and counter-recommendations.</p>
       <div class="cta-row">
         <a href="https://github.com/snapsynapse/turnfile/tree/main/examples/inception" class="btn btn-primary" target="_blank" rel="noopener">Open the inception archive &rarr;</a>
@@ -738,11 +870,11 @@ PRD-049  Same-family multi-instance collaboration
     <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.75rem;">Three full-active lanes, one provisional checker, one onboarding candidate, one unmodified protocol across eleven model versions.</p>
 
     <aside class="canonical-note" role="note">
-      <strong>Canonical reference.</strong> This page is the authoritative landing for the Turnfile protocol. The maintainer&rsquo;s forward intent and alignment source is
+      <strong>Canonical record.</strong> Turnfile is retired as of <time datetime="2026-11-30">2026-11-30</time>, and this page is its record. The maintainer&rsquo;s intent, including the retirement decision, is
       <a href="https://github.com/snapsynapse/turnfile/blob/main/INTENT.md" target="_blank" rel="noopener">INTENT.md</a>
       in the repository; any cross-posts on LinkedIn, PAICE.work, or other platforms are derived from those sources and should cite
       <a href="https://turnfile.work/">turnfile.work</a> as canonical.
-      Last substantive revision: <time datetime="2026-10-11">2026-10-11</time>.
+      Last substantive revision: <time datetime="2026-11-30">2026-11-30</time>.
       <a href="https://github.com/snapsynapse/turnfile/commits/main/INTENT.md" target="_blank" rel="noopener">Revision history &rarr;</a>
     </aside>
   </div>
@@ -765,11 +897,93 @@ PRD-049  Same-family multi-instance collaboration
         <a href="https://github.com/snapsynapse/turnfile/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a>
         <a href="https://github.com/snapsynapse/turnfile/commits/main/INTENT.md" target="_blank" rel="noopener">Revisions</a>
         <a href="/llms.txt">llms.txt</a>
-        <a href="https://github.com/sponsors/snapsynapse" target="_blank" rel="noopener">Sponsor</a>
+        <a href="#record-video">Record video</a>
       </div>
     </div>
   </div>
 </footer>
+
+<script>
+  // Record video. Plays position N of the series playlist (data-playlist-id, data-playlist-index,
+  // counted from 1 as YouTube's playlist page numbers it), so a re-cut is swapped on YouTube
+  // without changing this page. Falls back to data-video-id, the cut this page shipped with.
+  (function () {
+    var link = document.getElementById('record-video');
+    if (!link) return;
+    // Following the caption's "Transcript" link opens the transcript.
+    var transcript = document.getElementById('transcript');
+    document.querySelectorAll('a[href="#transcript"]').forEach(function (a) {
+      a.addEventListener('click', function () { if (transcript) transcript.open = true; });
+    });
+    var title = link.dataset.videoTitle;
+    function singleFrame() {
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(link.dataset.videoId) + '?autoplay=1&rel=0';
+      frame.title = title;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      return frame;
+    }
+    link.addEventListener('click', function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+      event.preventDefault();
+      var holder = document.createElement('div');
+      holder.className = 'record-video';
+      link.replaceWith(holder);
+      var list = link.dataset.playlistId;
+      var at = parseInt(link.dataset.playlistIndex, 10) - 1;
+      var done = false;
+      var left = false;
+      function fallback() {
+        if (done) return;
+        done = true;
+        var frame = singleFrame();
+        holder.replaceChildren(frame);
+        frame.focus();
+      }
+      if (!list || !(at >= 0)) return fallback();
+      var target = document.createElement('div');
+      holder.appendChild(target);
+      var timer = setTimeout(fallback, 8000);
+      window.onYouTubeIframeAPIReady = function () {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        new YT.Player(target, {
+          host: 'https://www.youtube-nocookie.com',
+          width: '100%',
+          height: '100%',
+          playerVars: { rel: 0 },
+          events: {
+            onReady: function (e) {
+              var frame = e.target.getIframe();
+              frame.title = title;
+              e.target.loadPlaylist({ list: list, listType: 'playlist', index: at });
+              frame.focus();
+            },
+            onStateChange: function (e) {
+              // YouTube's script resets the frame title; keep this page's.
+              var p = e.target;
+              p.getIframe().title = title;
+              // Play this project's video only. When the playlist moves on, cue this one again.
+              if (left) return;
+              if (e.data === YT.PlayerState.ENDED || (e.data === YT.PlayerState.PLAYING && p.getPlaylistIndex() !== at)) {
+                left = true;
+                var ids = p.getPlaylist();
+                if (ids && ids[at]) p.cueVideoById(ids[at]); else p.stopVideo();
+              }
+            }
+          }
+        });
+      };
+      var api = document.createElement('script');
+      api.src = 'https://www.youtube.com/iframe_api';
+      api.onerror = function () { clearTimeout(timer); fallback(); };
+      document.head.appendChild(api);
+    });
+  })();
+</script>
 
 </body>
 </html>

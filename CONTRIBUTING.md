@@ -2,6 +2,12 @@
 
 Thank you for your interest in Turnfile (SNAP — Structured Negotiation of Autonomous Peers).
 
+> **Status: retired.** Turnfile was retired on 2026-11-30 and this repository is archived. Issues,
+> pull requests and protocol proposals are no longer accepted or reviewed. The specification
+> (v1.0.0) and final release (v1.0.1) remain available under their licenses, and forks are welcome.
+> See [INTENT.md](INTENT.md#retired). The rest of this document records how contributions worked
+> while the project was active.
+
 ## How this project works
 
 This protocol was developed through real multi-agent collaboration sessions and continues to evolve through practice. Contributions that come from real-world usage carry the most weight.
@@ -67,13 +73,9 @@ The invariant rules in `docs/PROTOCOL_CORE.md` section 3 are intentionally hard 
 
 ## Public-site delivery evidence
 
-Before delivery review, assess https://turnfile.work/ with Siteline and reconcile the result
-against the candidate source. Retain the timestamp, evaluator commit, scanner and rubric versions,
-grade, score, findings, and target commit. For a persisted API result, also retain its result ID and
-confirmed storage location. Reconcile each finding against source and intended behavior; do not add
-irrelevant surfaces merely to improve a grade. A local candidate-engine diagnostic is not a
-persisted Siteline API result or live acceptance. After an authorized deployment, verify the
-deployed bytes and scan the live canonical site before recording acceptance.
+Retired with the project on 2026-11-30. While the project was active, each delivery of
+https://turnfile.work/ required a Siteline assessment reconciled against the candidate source and
+the deployed bytes. No further site deliveries are planned, so the lane has no remaining gate.
 
 ## License
 
